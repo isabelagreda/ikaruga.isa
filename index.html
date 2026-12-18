@@ -4447,7 +4447,7 @@ Contraseña: CoreanoporIkaruga2026PT2FL</div>
   <div class="section-header">
     <div class="section-tag">Planificador vigente</div>
     <h1 class="section-title">Horarios con cupo</h1>
-    <p class="section-desc">Horarios base en Argentina. Datos actualizados desde el Planificador de cursos IKARUGA para Noviembre y Diciembre 2026, y Enero y Marzo 2027. Próximas comisiones con cupo. Revisado el 25/11/2026.</p>
+    <p class="section-desc">Horarios base en Argentina. Próximas comisiones con cupo de diciembre 2026, enero y marzo 2027. Revisado el 18/12/2026.</p>
   </div>
 
   <div class="info-block" style="margin-bottom:18px;">
@@ -4459,7 +4459,7 @@ Contraseña: CoreanoporIkaruga2026PT2FL</div>
   </div>
 
   <div class="info-block" style="margin-bottom:18px;">
-    <strong>Cuotas:</strong> noviembre hasta 2, diciembre hasta 3 y enero hasta 4. Marzo permite hasta 5, excepto Inglés e Italiano, que permiten hasta 4. Seleccioná el mes de inicio antes de copiar la cotización.
+    <strong>Cuotas:</strong> diciembre hasta 3 y enero hasta 4. Marzo permite hasta 5, excepto Inglés e Italiano, que permiten hasta 4. Seleccioná el mes de inicio antes de copiar la cotización.
   </div>
 
   <div class="msg-card" style="margin-bottom:22px;border-left:4px solid var(--teal);">
@@ -4487,23 +4487,12 @@ Contraseña: CoreanoporIkaruga2026PT2FL</div>
   </div>
 
   <div class="tabs" id="horarios-tabs">
-    <button class="tab-btn active" onclick="showTab('horarios-tabs','hor-noviembre',this)">Noviembre 2026</button>
-    <button class="tab-btn" onclick="showTab('horarios-tabs','hor-diciembre',this)">Diciembre 2026</button>
+    <button class="tab-btn active" onclick="showTab('horarios-tabs','hor-diciembre',this)">Diciembre 2026</button>
     <button class="tab-btn" onclick="showTab('horarios-tabs','hor-enero',this)">Enero 2027</button>
     <button class="tab-btn" onclick="showTab('horarios-tabs','hor-marzo',this)">Marzo 2027</button>
     <button class="tab-btn" onclick="showTab('horarios-tabs','hor-zonas',this)">Horarios por país</button>
   </div>
-  <div class="tab-content active" id="hor-noviembre">
-    <div class="info-block" style="margin-bottom:14px;">
-      <strong>Noviembre:</strong> datos actualizados desde el planificador. Las comisiones visibles figuran con 4 módulos.
-    </div>
-    <table class="schedule-table">
-      <thead><tr><th>Curso</th><th>Comisión</th><th>Módulos</th><th>Día</th><th>Horario ARG</th><th>Inicio</th><th>Finaliza</th><th>Estado</th></tr></thead>
-      <tbody></tbody>
-    </table>
-  </div>
-
-  <div class="tab-content" id="hor-diciembre">
+  <div class="tab-content active" id="hor-diciembre">
     <div class="info-block">
       <strong>Diciembre 2026:</strong> actualizado desde el planificador. Todos los cursos visibles figuran con 4 módulos.
     </div>
@@ -4525,7 +4514,7 @@ Contraseña: CoreanoporIkaruga2026PT2FL</div>
 
   <div class="tab-content" id="hor-marzo">
     <div class="info-block">
-      <strong>Marzo 2027:</strong> grupos confirmados desde el planificador. Las comisiones de idiomas asiáticos y Alemán son de 5 módulos; Inglés e Italiano son de 4 módulos.
+      <strong>Marzo 2027:</strong> grupos confirmados desde el planificador. Japonés, Coreano, Chino, Tailandés y Alemán figuran con 5 módulos; Inglés, Italiano y Ruso 1 figuran con 4.
     </div>
     <table class="schedule-table">
       <thead><tr><th>Curso</th><th>Comisión</th><th>Módulos</th><th>Día</th><th>Horario ARG</th><th>Inicio</th><th>Finaliza</th><th>Estado</th></tr></thead>
@@ -5343,12 +5332,10 @@ const idiomaConfig = {
 };
 
 // ---- Horarios base en hora Argentina ----
-// Horarios confirmados desde Planificador de cursos IKARUGA — Noviembre/Diciembre 2026 y Enero/Marzo 2027
+// Horarios confirmados desde Planificador de cursos IKARUGA — Diciembre 2026 y Enero/Marzo 2027
 const horariosARG = {
   japones: {
     "Japonés 1": [
-      "Comisión AA · Lunes de 21:00 a 00:00 hs. (Inicia 23/11 · Finaliza 08/02 · Noviembre 4 módulos)",
-      "Comisión AC · Domingos de 14:00 a 17:00 hs. (Inicia 22/11 · Finaliza 14/02 · Noviembre 4 módulos)",
       "Comisión Y · Sábados de 16:00 a 19:00 hs. (Inicia 19/12 · Finaliza 13/03 · Diciembre 4 módulos)",
       "Comisión B · Lunes de 21:00 a 00:00 hs. (Inicia 18/01 · Finaliza 12/04 · Enero 4 módulos)",
       "Comisión A · Sábados de 16:00 a 19:00 hs. (Inicia 23/01 · Finaliza 10/04 · Enero 4 módulos)",
@@ -5362,7 +5349,7 @@ const horariosARG = {
       "Comisión A · Miércoles de 21:00 a 00:00 hs. (Inicia 20/01 · Finaliza 14/04 · Enero 4 módulos)"
     ],
     "Japonés 3": [
-      "Comisión E · Sábados de 16:00 a 19:00 hs. (Inicia 19/12 · Finaliza 13/03 · Diciembre 4 módulos)",
+      "Comisión E · Sábados de 16:00 a 19:00 hs. (Inicia 23/01 · Finaliza 10/04 · Enero 4 módulos)",
       "Comisión F · Domingos de 14:00 a 17:00 hs. (Inicia 20/12 · Finaliza 14/03 · Diciembre 4 módulos)",
       "Comisión A · Sábados de 16:00 a 19:00 hs. (Inicia 23/01 · Finaliza 10/04 · Enero 4 módulos)"
     ],
@@ -5382,28 +5369,28 @@ const horariosARG = {
     ],
     "Coreano 2": [
       "Comisión E · Sábados de 16:00 a 19:00 hs. (Inicia 19/12 · Finaliza 13/03 · Diciembre 4 módulos)",
-      "Comisión F · Lunes de 21:00 a 00:00 hs. (Inicia 21/12 · Finaliza 08/03 · Diciembre 4 módulos)",
+      "Comisión F · Lunes de 21:00 a 00:00 hs. (Inicia 18/01 · Finaliza 12/04 · Enero 4 módulos)",
       "Comisión A · Miércoles de 21:00 a 00:00 hs. (Inicia 24/03 · Finaliza 14/07 · Marzo 5 módulos)"
     ],
     "Coreano 3": [
-      "Comisión A · Miércoles de 21:00 a 00:00 hs. (Inicia 23/12 · Finaliza 10/03 · Diciembre 4 módulos)"
+      "Comisión A · Jueves de 21:00 a 00:00 hs. (Inicia 07/01 · Finaliza 25/03 · Enero 4 módulos)"
     ]
   },
   chino: {
     "Chino 1": [
-      "Comisión E · Sábados de 16:00 a 19:00 hs. (Inicia 19/12 · Finaliza 13/03 · Diciembre 4 módulos)",
+      "Comisión E · Sábados de 16:00 a 19:00 hs. (Inicia 26/12 · Finaliza 13/03 · Diciembre 4 módulos)",
       "Comisión F · Lunes de 21:00 a 00:00 hs. (Inicia 21/12 · Finaliza 08/03 · Diciembre 4 módulos)",
       "Comisión C · Jueves de 21:00 a 00:00 hs. (Inicia 21/01 · Finaliza 08/04 · Enero 4 módulos)",
       "Comisión A · Sábados de 16:00 a 19:00 hs. (Inicia 20/03 · Finaliza 10/07 · Marzo 5 módulos)",
       "Comisión B · Lunes de 21:00 a 00:00 hs. (Inicia 22/03 · Finaliza 12/07 · Marzo 5 módulos)"
     ],
     "Chino 2": [
-      "Comisión E · Miércoles de 21:00 a 00:00 hs. (Inicia 23/12 · Finaliza 10/03 · Diciembre 4 módulos)",
+      "Comisión E · Miércoles de 21:00 a 00:00 hs. (Inicia 20/01 · Finaliza 14/04 · Enero 4 módulos)",
       "Comisión B · Sábados de 16:00 a 19:00 hs. (Inicia 23/01 · Finaliza 10/04 · Enero 4 módulos)",
       "Comisión A · Sábados de 16:00 a 19:00 hs. (Inicia 20/03 · Finaliza 10/07 · Marzo 5 módulos)"
     ],
     "Chino 3": [
-      "Comisión A · Miércoles de 21:00 a 00:00 hs. (Inicia 23/12 · Finaliza 10/03 · Diciembre 4 módulos)"
+      "Comisión A · Miércoles de 21:00 a 00:00 hs. (Inicia 20/01 · Finaliza 14/04 · Enero 4 módulos)"
     ]
   },
   tailandes: {
@@ -5412,11 +5399,11 @@ const horariosARG = {
       "Comisión A · Lunes de 21:00 a 00:00 hs. (Inicia 22/03 · Finaliza 12/07 · Marzo 5 módulos)"
     ],
     "Tailandés 2": [
-      "Comisión C · Sábados de 16:00 a 19:00 hs. (Inicia 19/12 · Finaliza 13/03 · Diciembre 4 módulos)",
+      "Comisión C · Sábados de 16:00 a 19:00 hs. (Inicia 23/01 · Finaliza 10/04 · Enero 4 módulos)",
       "Comisión A · Sábados de 16:00 a 19:00 hs. (Inicia 20/03 · Finaliza 10/07 · Marzo 5 módulos)"
     ],
     "Tailandés 3": [
-      "Comisión B · Lunes de 21:00 a 00:00 hs. (Inicia 21/12 · Finaliza 08/03 · Diciembre 4 módulos)"
+      "Comisión B · Lunes de 21:00 a 00:00 hs. (Inicia 18/01 · Finaliza 12/04 · Enero 4 módulos)"
     ]
   },
   ingles: {
@@ -5424,17 +5411,15 @@ const horariosARG = {
       "Comisión A · Sábados de 16:00 a 18:00 hs. (Inicia 23/01 · Finaliza 10/04 · Enero 4 módulos)",
       "Comisión B · Miércoles de 20:00 a 22:00 hs. (Inicia 24/03 · Finaliza 09/06 · Marzo 4 módulos)"
     ],
-    "Inglés A2": ["Comisión B · Jueves de 20:00 a 22:00 hs. (Inicia 26/11 · Finaliza 18/02 · Noviembre 4 módulos)", "Comisión C · Sábados de 16:00 a 18:00 hs. (Inicia 19/12 · Finaliza 13/03 · Diciembre 4 módulos)", "Comisión A · Martes de 20:00 a 22:00 hs. (Inicia 23/03 · Finaliza 08/06 · Marzo 4 módulos)"],
-    "Inglés B1": ["Comisión A · Miércoles de 20:00 a 22:00 hs. (Inicia 23/12 · Finaliza 10/03 · Diciembre 4 módulos)"]
+    "Inglés A2": ["Comisión C · Sábados de 16:00 a 18:00 hs. (Inicia 23/01 · Finaliza 10/04 · Enero 4 módulos)", "Comisión A · Martes de 20:00 a 22:00 hs. (Inicia 23/03 · Finaliza 08/06 · Marzo 4 módulos)"],
+    "Inglés B1": ["Comisión A · Miércoles de 20:00 a 22:00 hs. (Inicia 20/01 · Finaliza 14/04 · Enero 4 módulos)"]
   },
   aleman: {
     "Alemán A1": [
       "Comisión D · Domingos de 14:00 a 17:00 hs. (Inicia 20/12 · Finaliza 14/03 · Diciembre 4 módulos)",
       "Comisión A · Miércoles de 21:00 a 00:00 hs. (Inicia 24/03 · Finaliza 14/07 · Marzo 5 módulos)"
     ],
-    "Alemán A2": [
-      "Comisión C · Sábados de 16:00 a 19:00 hs. (Inicia 19/12 · Finaliza 13/03 · Diciembre 4 módulos)"
-    ]
+    "Alemán A2": ["Comisión C · Sábados de 16:00 a 19:00 hs. (Inicia 23/01 · Finaliza 10/04 · Enero 4 módulos)"]
   },
   italiano: {
     "Italiano A1": ["Comisión C · Sábados de 17:00 a 19:00 hs. (Inicia 19/12 · Finaliza 13/03 · Diciembre 4 módulos)", "Comisión A · Miércoles de 20:00 a 22:00 hs. (Inicia 24/03 · Finaliza 14/07 · Marzo 4 módulos)"],
@@ -5447,7 +5432,7 @@ const horariosARG = {
   },
   ruso: {
     "Ruso 1": [
-      "Comisión B · Sábados de 16:00 a 19:00 hs. (Inicia 19/12 · Finaliza 13/03 · Diciembre 4 módulos)"
+      "Comisión B · Sábados de 16:00 a 19:00 hs. (Inicia 20/03 · Finaliza 12/06 · Marzo 4 módulos)"
     ]
   }
 };
@@ -5470,7 +5455,7 @@ function convertHorarios(nivHorarios, diff) {
 }
 
 function renderScheduleTables() {
-  const rows = { noviembre: [], diciembre: [], enero: [], marzo: [] };
+  const rows = { diciembre: [], enero: [], marzo: [] };
   const pattern = /^Comisión (.+?) · (.+?) de (\d{2}:\d{2}) a (\d{2}:\d{2}) hs\. \(Inicia (\d{2}\/\d{2}) · Finaliza (\d{2}\/\d{2}) · (\w+) (\d+) módulos\)$/u;
 
   for (const levels of Object.values(horariosARG)) {
